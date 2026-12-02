@@ -1,0 +1,13 @@
+# Build outputs — never committed.
+out/
+out2/
+build/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+node_modules/
+.DS_Store
